@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Sindhu Adhimalla — Computer Science student and aspiring software developer." />
+<title>Sindhu Adhimalla | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <a class="brand" href="#home">Sindhu<span>.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+    <a class="nav-cta" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="status"><span class="dot"></span>Open to internships</p>
+    <h1>Sindhu<br>Adhimalla</h1>
+    <p class="role">Computer Science student building <em>web apps</em> and learning AI.</p>
+    <p class="hero-text">I turn ideas into useful, carefully built software, working with Java, Python, Django and the web stack in between.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#projects">View my projects</a>
+      <a class="button ghost" href="#contact">Get in touch</a>
+      <a class="button ghost" href="https://github.com/Sindhu-Adhimalla" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </div>
+  <div class="hero-art" id="tilt">
+    <div class="glow"></div>
+    <div class="code-card">
+      <div class="code-top"><i></i><i></i><i></i><span>Developer.java</span></div>
+      <pre id="code" aria-label="Java class describing Sindhu as a developer"></pre>
+    </div>
+    <div class="chip chip-a">Java</div><div class="chip chip-b">Django</div><div class="chip chip-c">PostgreSQL</div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about-grid reveal">
+    <h2>Curious by nature, driven by building.</h2>
+    <div>
+      <p class="lead">I'm a third-year B.Tech Computer Science and Engineering student at Mahatma Gandhi Institute of Technology.</p>
+      <p>I like understanding how things work, solving programming problems, and building applications that meet practical needs. Right now I'm strengthening my foundations in Java, data structures and AI while exploring full-stack development.</p>
+      <div class="facts">
+        <div><strong>2028</strong><small>Graduating</small></div>
+        <div><strong>CSE</strong><small>Field of study</small></div>
+        <div><strong>Java</strong><small>Favourite language</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <h2 class="reveal">Skills and tools</h2>
+  <div class="skills reveal">
+    <article class="skill"><h3>Programming</h3><div class="tags"><span>Java</span><span>Python</span><span>JavaScript</span><span>SQL</span></div></article>
+    <article class="skill"><h3>Web development</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>Django</span><span>Flask</span><span>Node.js</span><span>Express.js</span></div></article>
+    <article class="skill"><h3>Databases</h3><div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>Oracle</span><span>SQLite</span></div></article>
+    <article class="skill"><h3>Workflow</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>pgAdmin</span></div></article>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <h2 class="reveal">Things I've built</h2>
+  <div class="projects">
+    <article class="card reveal">
+      <span class="kind">Web application</span>
+      <h3>Event Registration System</h3>
+      <p>Manages event sign-ups end to end, built to practise backend development and database integration.</p>
+      <div class="tags"><span>Django</span><span>PostgreSQL</span><span>Python</span></div>
+      <a class="repo" href="https://github.com/Sindhu-Adhimalla/CodeAlpha_Event_Registration_System" target="_blank" rel="noreferrer">View on GitHub</a>
+    </article>
+    <article class="card reveal">
+      <span class="kind">Web application</span>
+      <h3>URL Shortener</h3>
+      <p>Turns long URLs into short, shareable links and covers the fundamentals of routing, storage and redirects.</p>
+      <div class="tags"><span>Web development</span><span>Backend</span></div>
+      <a class="repo" href="https://github.com/Sindhu-Adhimalla/CodeAlpha_URLShortener" target="_blank" rel="noreferrer">View on GitHub</a>
+    </article>
+    <article class="card wide reveal">
+      <span class="kind">Full-stack application</span>
+      <h3>Travel Planning App</h3>
+      <p>Brings location and weather data together on an interactive map so trips are easier to plan.</p>
+      <div class="tags"><span>Express.js</span><span>MySQL</span><span>APIs</span><span>Leaflet</span></div>
+      <a class="repo" href="https://github.com/Sindhu-Adhimalla/Travel_Planning" target="_blank" rel="noreferrer">View on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="education">
+  <h2 class="reveal">Education</h2>
+  <div class="edu reveal">
+    <div class="mark">MGIT</div>
+    <div><h3>Mahatma Gandhi Institute of Technology</h3><p>B.Tech, Computer Science and Engineering</p><small>Expected graduation: 2028</small></div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <h2 class="reveal">Let's build something meaningful.</h2>
+  <p class="reveal">I'm interested in software development and AI opportunities, collaborations, and learning from good teams.</p>
+  <div class="hero-actions reveal">
+    <a class="button primary" href="mailto:sindhu.adhimalla@gmail.com">Email me</a>
+    <a class="button ghost" href="https://github.com/Sindhu-Adhimalla" target="_blank" rel="noreferrer">GitHub</a>
+    <a class="button ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+  </div>
+</section>
+</main>
+<footer><span>Designed and built by Sindhu Adhimalla</span><a href="#home">Back to top</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
